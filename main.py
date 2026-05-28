@@ -3,7 +3,7 @@ from fastapi import FastAPI, Request
 from worker import process_pr_review
 
 app = FastAPI(title="AI Code Review Bot")
-
+__myvar = "This was created to test the AI feedback"
 
 @app.post("/webhook")
 async def github_webhook(request: Request):
